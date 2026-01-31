@@ -1,0 +1,14 @@
+{
+  "name": "aquilainnovations/aqlstore-client",
+  "description": "PHP client for AQLStore server API",
+  "type": "library",
+  "license": "proprietary",
+  "autoload": {
+    "psr-4": {
+      "Aquilainnovations\\Aqlstore\\api\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  }
+}
